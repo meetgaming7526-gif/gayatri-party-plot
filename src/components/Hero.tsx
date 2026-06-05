@@ -2,12 +2,13 @@
 
 import React, { useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { Calendar, ChevronDown, Image as ImageIcon, Star, Compass, Award } from "lucide-react";
+import { Calendar, ChevronDown, Image as ImageIcon, Star, Award } from "lucide-react";
 
 export default function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
-  
+
   // Scroll Parallax Hooks
   const { scrollY } = useScroll();
   const yBg = useTransform(scrollY, [0, 1000], ["0%", "30%"]);
@@ -15,34 +16,53 @@ export default function Hero() {
   const opacityContent = useTransform(scrollY, [0, 500], [1, 0]);
   const yContent = useTransform(scrollY, [0, 500], [0, -60]);
 
+  // Primary hero image — encoded for spaces in filename
+  const heroImage = "/images/hero/WhatsApp%20Image%202026-06-05%20at%204.51.11%20PM%20(10).jpeg";
+
   return (
-    <section 
+    <section
       ref={containerRef}
       className="relative h-screen flex items-center justify-center overflow-hidden bg-luxury-black"
     >
       {/* Background Container (Parallax Animated) */}
-      <motion.div 
+      <motion.div
         style={{ y: yBg, scale: scaleBg }}
         className="absolute inset-0 w-full h-full select-none pointer-events-none"
       >
-        {/* Dark Vignette Overlay */}
+        {/* Dark Vignette Overlay — sits above the image, below content */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-black/75 z-10" />
 
-        {/* Video Loop (Support with image fallback) */}
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="w-full h-full object-cover opacity-80"
-          poster="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920&auto=format&fit=crop"
-        >
-          {/* Future real venue looping video source (using Mixkit premium slow-motion wedding preview for demonstration) */}
-          <source 
-            src="https://assets.mixkit.co/videos/preview/mixkit-wedding-ceremony-walkway-in-slow-motion-44588-large.mp4" 
-            type="video/mp4" 
-          />
-        </video>
+        {/*
+          Real Gayatri Party Plot hero image.
+          Next.js <Image> with fill + object-cover replaces the video/poster.
+          The video element is kept below as a progressive enhancement —
+          if you add a real .mp4 later, uncomment it and it will layer on top.
+        */}
+        <Image
+          src={heroImage}
+          alt="Gayatri Party Plot — Bharuch's Premier Wedding Venue"
+          fill
+          priority
+          quality={90}
+          className="object-cover object-center opacity-80"
+          sizes="100vw"
+        />
+
+        {/*
+          ── Optional future video upgrade ──
+          When you have a real venue video, uncomment this block.
+          It will overlay the image automatically (z-index stacking).
+
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="absolute inset-0 w-full h-full object-cover opacity-80 z-[1]"
+          >
+            <source src="/videos/gayatri-venue.mp4" type="video/mp4" />
+          </video>
+        */}
       </motion.div>
 
       {/* Decorative Luxury Frames */}
@@ -50,7 +70,7 @@ export default function Hero() {
       <div className="absolute inset-8 border border-gold-500/20 pointer-events-none z-20 hidden sm:block" />
 
       {/* Hero Content Area */}
-      <motion.div 
+      <motion.div
         style={{ y: yContent, opacity: opacityContent }}
         className="relative z-30 max-w-5xl mx-auto px-4 text-center text-white flex flex-col items-center mt-12 sm:mt-16"
       >

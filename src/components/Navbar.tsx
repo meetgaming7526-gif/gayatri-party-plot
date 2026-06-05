@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone, Calendar } from "lucide-react";
@@ -45,21 +46,22 @@ export default function Navbar() {
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
           scrolled
             ? "bg-white/90 backdrop-blur-lg shadow-[0_4px_30px_rgba(212,175,55,0.03)] border-b border-gold-500/10 py-3"
-            : "bg-transparent py-6"
+            :  "bg-red-500 py-6 border-4 border-yellow-500"
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center">
-            {/* Elegant Luxury Logo */}
-            <Link href="/" className="flex flex-col group relative">
-              <span className={`font-serif tracking-[0.2em] leading-none transition-colors duration-300 ${
-                scrolled ? "text-luxury-black" : "text-luxury-black lg:text-white"
-              } text-xl sm:text-2xl font-bold`}>
-                GAYATRI
-              </span>
-              <span className="font-serif tracking-[0.3em] text-[8px] sm:text-[9px] text-gold-500 font-bold mt-1 uppercase">
-                Party Plot &bull; Venue
-              </span>
+
+            {/* ── LOGO (desktop & mobile) ── */}
+            <Link href="/" className="flex items-center">
+              <Image
+                src="/logo/logo.png"
+                alt="Gayatri Party Plot & Venue"
+                width={140}
+                height={48}
+                className="h-10 sm:h-12 w-auto object-contain"
+                priority
+              />
             </Link>
 
             {/* Desktop Navigation Link Items */}
@@ -150,14 +152,16 @@ export default function Navbar() {
               onClick={(e) => e.stopPropagation()}
             >
               <div className="mt-16 space-y-8">
-                {/* Brand Logo in Menu */}
+
+                {/* ── LOGO inside mobile drawer ── */}
                 <div className="flex flex-col border-b border-gold-100 pb-6">
-                  <span className="font-serif tracking-[0.2em] text-luxury-black text-xl font-bold">
-                    GAYATRI
-                  </span>
-                  <span className="font-serif tracking-[0.3em] text-[8px] text-gold-500 font-bold uppercase mt-1">
-                    Party Plot &bull; Venue
-                  </span>
+                  <Image
+                    src="/logo/logo.png"
+                    alt="Gayatri Party Plot & Venue"
+                    width={120}
+                    height={40}
+                    className="h-9 w-auto object-contain"
+                  />
                 </div>
 
                 <div className="flex flex-col space-y-4">
