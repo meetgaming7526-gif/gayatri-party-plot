@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  
+  --color-gold-50: #fbf9f4;
+  --color-gold-100: #f5eedc;
+  --color-gold-200: #ebdbaa;
+  --color-gold-300: #debf72;
+  --color-gold-400: #cf9f45;
+  --color-gold-500: #b8862b; /* Pure Luxury Gold */
+  --color-gold-600: #9c6c21;
+  --color-gold-700: #7d511a;
+  --color-gold-800: #623f17;
+  --color-gold-900: #4a2f12;
+  
+  --color-gold-accent: #d4af37; /* Metallic Bright Gold */
+  --color-gold-light: #f1ebd8;
+  --color-gold-dark: #aa841c;
+  
+  --color-luxury-black: #0c0b0a;
+  --color-luxury-charcoal: #1c1a17;
+  --color-luxury-cream: #faf8f5;
+  --color-luxury-gold-bg: #f5ebd3;
+}
+
+:root {
+  --background: #faf8f5;
+  --foreground: #1c1a17;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0b0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #b8862b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Custom Gold Gradient text utility */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #aa841c 0%, #d4af37 50%, #f1ebd8 100%);
+  -webkit-background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom Gold Button gradient */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #8a6710 0%, #d4af37 50%, #8a6710 100%);
+}
+
+.bg-gold-gradient-hover {
+  background: linear-gradient(135deg, #d4af37 0%, #f1ebd8 50%, #d4af37 100%);
+}
+
+/* Luxury border styles */
+.border-gold-elegant {
+  border-image: linear-gradient(to right, #8a6710, #d4af37, #8a6710) 1;
+}
+
+/* Glassmorphism Styles */
+.glass-luxury {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.glass-dark {
+  background: rgba(12, 11, 10, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+/* Masonry layout column helper */
+.masonry-cols {
+  column-count: 1;
+  column-gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .masonry-cols {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-cols {
+    column-count: 3;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}
+
+/* Luxury Golden Glow hover effects */
+.hover-gold-glow {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-gold-glow:hover {
+  box-shadow: 0 10px 30px -5px rgba(212, 175, 55, 0.18);
+  border-color: rgba(212, 175, 55, 0.4);
+  transform: translateY(-2px);
+}
