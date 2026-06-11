@@ -52,7 +52,7 @@ export default function StickyBooking() {
             className="fixed bottom-0 left-0 w-full z-45 bg-white/95 backdrop-blur-lg border-t border-gold-500/10 p-3.5 flex sm:hidden justify-between items-center shadow-[0_-10px_30px_rgba(12,11,10,0.08)]"
           >
             <a
-              href="tel:+919876543210"
+              href="tel:+919662512077"
               className="flex items-center justify-center gap-2 py-3 px-5 rounded-full border border-neutral-200 text-neutral-800 text-[10px] font-bold uppercase tracking-wider w-[46%]"
             >
               <Phone size={12} className="text-gold-500" />

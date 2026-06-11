@@ -475,11 +475,11 @@ export default function HomePage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
             <a
-              href="tel:+919876543210"
+              href="tel:+919662512077"
               className="flex items-center justify-center gap-2.5 w-full sm:w-auto px-8 py-4 bg-transparent hover:bg-white/10 text-white text-[11px] font-bold uppercase tracking-widest rounded-full border border-white/25 hover:border-white transition-colors cursor-pointer"
             >
               <Phone size={14} className="text-gold-400" />
-              <span>Call +91 98765 43210</span>
+              <span>Call +91 96625 12077</span>
             </a>
             <Link
               href="/contact?visit=true"

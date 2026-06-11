@@ -175,14 +175,14 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={16} className="text-gold-500 shrink-0" />
-                <a href="tel:+919876543210" className="hover:text-gold-400 transition-colors">
-                  +91 98765 43210
+                <a href="tel:+919662512077" className="hover:text-gold-400 transition-colors">
+                  +91 96625 12077
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-gold-500 shrink-0" />
-                <a href="mailto:info@gayatripartyplot.com" className="hover:text-gold-400 transition-colors">
-                  info@gayatripartyplot.com
+                <a href="mailto:mpatel260507@gmail.com" className="hover:text-gold-400 transition-colors">
+                  mpatel260507@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">

@@ -142,7 +142,7 @@ export default function PackagesPage() {
           </p>
           <div className="pt-2">
             <a
-              href="tel:+919876543210"
+              href="tel:+919662512077"
               className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-gold-400 hover:text-gold-500"
             >
               <Phone size={14} />

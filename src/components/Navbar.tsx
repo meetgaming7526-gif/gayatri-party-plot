@@ -96,7 +96,7 @@ export default function Navbar() {
             {/* CTA Actions */}
             <div className="hidden sm:flex items-center space-x-4">
               <a
-                href="tel:+919876543210"
+                href="tel:+919662512077"
                 className={`flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest py-3 px-5 rounded-full border transition-all duration-300 ${
                   scrolled
                     ? "border-neutral-200 text-neutral-700 hover:border-gold-500 hover:text-gold-500"
@@ -186,11 +186,11 @@ export default function Navbar() {
 
               <div className="flex flex-col gap-3 mt-8">
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+919662512077"
                   className="flex items-center justify-center gap-2.5 w-full text-center text-[10px] font-bold uppercase tracking-wider py-4 rounded-full border border-neutral-200 text-neutral-800 hover:bg-neutral-50 transition-colors"
                 >
                   <Phone size={14} className="text-gold-500" />
-                  <span>Call +91 98765 43210</span>
+                  <span>Call +91 96625 12077</span>
                 </a>
                 <Link
                   href="/contact?visit=true"

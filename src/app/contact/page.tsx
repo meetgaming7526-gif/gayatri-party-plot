@@ -6,7 +6,7 @@ import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 
 export default function ContactPage() {
   const getWhatsAppLink = () => {
-    const phoneNumber = "919876543210";
+    const phoneNumber = "919662512077";
     const message = "Hello Gayatri Party Plot, I would like to inquire about booking the lawn for an upcoming event. Please let me know the booking details.";
     return `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
   };
@@ -82,8 +82,8 @@ export default function ContactPage() {
                       Call Coordinator
                     </h4>
                     <p className="text-xs sm:text-sm text-neutral-600 font-light mt-1">
-                      <a href="tel:+919876543210" className="hover:text-gold-500 transition-colors font-semibold">
-                        +91 98765 43210
+                      <a href="tel:+919662512077" className="hover:text-gold-500 transition-colors font-semibold">
+                        +91 96625 12077
                       </a>
                     </p>
                   </div>
